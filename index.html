@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guardiões da APA</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+
+      .text-justified {
+        text-align: justify;
+        text-justify: inter-word;
+      }
+
+      #sobre, #educacao-ambiental, #trilhas, #contato, #mapas {
+        scroll-margin-top: 6rem;
+      }
+
+      .lightbox {
+        position: fixed;
+        inset: 0;
+        display: none;
+        background: rgba(0,0,0,0.85);
+        justify-content: center;
+        align-items: center;
+        z-index: 60;
+        padding: 2rem;
+      }
+      .lightbox.active { display: flex; }
+      .lightbox img { max-width: 100%; max-height: 80vh; border-radius: 0.5rem; }
+      .lightbox .controls {
+        position: absolute; inset: 0; display:flex;
+        align-items:center; justify-content:space-between;
+        pointer-events:none;
+      }
+      .lightbox button {
+        background: rgba(255,255,255,0.06); border: none;
+        pointer-events:auto; padding: .5rem 1rem;
+        border-radius: .375rem; color: white;
+      }
+
+      .gallery-thumb { cursor: pointer; }
+
+      .focus-outline:focus {
+        outline: 3px solid rgba(34,197,94,0.6);
+        outline-offset: 2px;
+      }
+    </style>
+  </head>
+
+  <body class="bg-white text-gray-800">
+
+    <header class="sticky top-0 z-10 bg-white shadow-md flex justify-between items-center px-8 py-4">
+      <h1 class="text-xl font-semibold tracking-wide">GUARDIÕES DA APA</h1>
+
+      <nav class="hidden md:flex space-x-8 text-sm text-gray-500">
+        <a href="#" class="hover:text-black transition duration-300">projetos</a>
+        <a href="#sobre" class="hover:text-black transition duration-300">sobre</a>
+        <a href="#mapas" class="hover:text-black transition duration-300">mapas</a>
+        <a href="#trilhas" class="hover:text-black transition duration-300">trilha ecológica virtual</a>
+        <a href="#educacao-ambiental" class="hover:text-black transition duration-300">educação ambiental</a>
+        <a href="#contato" class="hover:text-black transition duration-300">contato</a>
+      </nav>
+    </header>
+
+    <section class="px-8 py-20 text-center">
+      <img src="LOGO-removebg-preview.png" alt="Logo Guardiões da APA" class="mx-auto w-48 mb-8" />
+      <h2 class="text-4xl md:text-5xl font-semibold leading-tight mb-6">GUARDIÕES DA APA - JOANES IPITANGA</h2>
+      <p class="max-w-3xl mx-auto text-gray-600 text-lg">
+        O projeto <strong>Guardiões da APA</strong> tem como objetivo promover a conservação ambiental, educação ecológica e o engajamento das comunidades locais na proteção das áreas de preservação ambiental.
+      </p>
+    </section>
+
+    <section class="px-8 py-10 bg-gray-50">
+      <div class="max-w-full mx-auto">
+        <h3 class="text-3xl font-semibold mb-6 text-center text-gray-900">APA Joanes-Ipitanga: Nosso Território</h3>
+        <img src="MAPA.jpeg" alt="Mapa da APA Joanes-Ipitanga" class="w-full h-auto object-cover rounded-lg shadow-xl" />
+        <p class="text-center text-gray-600 text-sm mt-4">
+          Visualização da Área de Proteção Ambiental Joanes-Ipitanga.
+        </p>
+      </div>
+    </section>
+
+    <section class="px-8 py-10 border-t border-gray-200">
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 text-sm">
+        <div>
+          <p class="text-gray-400 uppercase tracking-widest">Ano</p>
+          <p class="mt-1 text-gray-800">2025</p>
+        </div>
+        <div>
+          <p class="text-gray-400 uppercase tracking-widest">Local</p>
+          <p class="mt-1 text-gray-800">Simões Filho - BA, Brasil</p>
+        </div>
+        <div>
+          <p class="text-gray-400 uppercase tracking-widest">Área</p>
+          <p class="mt-1 text-gray-800">APA Joanes-Ipitanga</p>
+        </div>
+        <div>
+          <p class="text-gray-400 uppercase tracking-widest">Parceiros</p>
+          <p class="mt-1 text-gray-800">IFBA, Projeto TEIAS</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="sobre" class="px-16 py-20 bg-gray-50 border-y border-gray-200">
+      <div class="max-w-full mx-auto">
+        <h3 class="text-3xl font-semibold mb-6 text-center text-gray-900">Sobre o Guardiões da APA</h3>
+        <p class="text-gray-700 leading-relaxed text-justified mb-4">
+          O Projeto Guardiões da APA Joanes-Ipitanga é uma iniciativa de extensão...
+        </p>
+
+        <p class="text-gray-700 leading-relaxed text-justified">
+          Com o apoio de parceiros estratégicos como o Projeto TEIAS...
+        </p>
+      </div>
+    </section>
+
+    <section class="px-8 py-20">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <img src="JUNTOS.jpeg" alt="Equipe Guardiões da APA" class="w-full h-96 object-cover rounded-lg shadow-xl" />
+        <div class="bg-gray-200 h-96 flex items-center justify-center rounded-lg shadow-xl">
+          <p class="text-gray-600 font-medium">Outra Imagem Relevante</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="educacao-ambiental" class="px-16 py-20 border-t border-gray-200">
+      <h3 class="text-3xl font-semibold mb-6 text-center text-gray-900">Educação Ambiental e Cidadania</h3>
+
+      <p class="text-gray-700 leading-relaxed text-justified mb-4">
+        A educação ambiental é o pilar fundamental do Guardiões da APA...
+      </p>
+
+      <p class="text-gray-700 leading-relaxed text-justified">
+        Desenvolvemos materiais educativos...
+      </p>
+    </section>
+
+    <!-- 🌱🌎 MAPAS CORRIGIDOS (IMAGENS INTEIRAS + TEXTOS EMBAIXO) -->
+    <section id="mapas" class="px-8 py-20 bg-white border-t border-gray-200">
+      <div class="max-w-5xl mx-auto text-center">
+
+        <h3 class="text-3xl font-semibold mb-4 text-gray-900">Nossos Mapas</h3>
+        <p class="text-gray-600 mb-12">
+          Aqui você encontrará mapas detalhados da APA Joanes-Ipitanga.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+
+          <div class="rounded-lg shadow-md bg-white overflow-hidden">
+            <img src="mapa_topografico.jpg" alt="Mapa Topográfico"
+                 class="w-full h-auto rounded-t-lg gallery-thumb focus-outline"
+                 data-type="map" tabindex="0">
+            <p class="text-gray-800 font-medium p-3">1. Mapa Topográfico</p>
+          </div>
+
+          <div class="rounded-lg shadow-md bg-white overflow-hidden">
+            <img src="MAPA.jpeg" alt="Mapa de Vegetação"
+                 class="w-full h-auto rounded-t-lg gallery-thumb focus-outline"
+                 data-type="map" tabindex="0">
+            <p class="text-gray-800 font-medium p-3">2. Mapa de Vegetação</p>
+          </div>
+
+          <div class="rounded-lg shadow-md bg-white overflow-hidden">
+            <img src="mapa_hidrico.jpg" alt="Mapa Hídrico"
+                 class="w-full h-auto rounded-t-lg gallery-thumb focus-outline"
+                 data-type="map" tabindex="0">
+            <p class="text-gray-800 font-medium p-3">3. Mapa Hídrico</p>
+          </div>
+
+          <div class="rounded-lg shadow-md bg-white overflow-hidden">
+            <img src="mapa_fauna.jpg" alt="Mapa de Fauna"
+                 class="w-full h-auto rounded-t-lg gallery-thumb focus-outline"
+                 data-type="map" tabindex="0">
+            <p class="text-gray-800 font-medium p-3">4. Mapa de Fauna</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox">
+      <button id="lb-close" class="absolute top-6 right-6 bg-white text-gray-800 rounded-full px-3 py-1">✕</button>
+      <div class="controls">
+        <button id="lb-prev">◀</button>
+        <button id="lb-next">▶</button>
+      </div>
+      <img id="lb-img" alt="Imagem ampliada" />
+    </div>
+
+    <section id="trilhas" class="px-8 py-20 bg-gray-50 border-t border-gray-200">
+      <h3 class="text-3xl font-semibold mb-4 text-center text-gray-900">Trilhas Ecológicas Virtuais</h3>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+        <img src="JUNTOS.jpeg" alt="Trilha - 1"
+             class="rounded-lg shadow-md cursor-pointer gallery-thumb focus-outline"
+             tabindex="0" data-gallery="trilha" />
+
+        <img src="FAUNA.jpg" alt="FAUNA - 2"
+             class="rounded-lg shadow-md cursor-pointer gallery-thumb focus-outline"
+             tabindex="0" data-gallery="trilha" />
+
+        <img src="HIDRICO.jpg" alt="HIDRICO - 3"
+             class="rounded-lg shadow-md cursor-pointer gallery-thumb focus-outline"
+             tabindex="0" data-gallery="trilha" />
+
+        <img src="VÍDEO.jpg" alt="VÍDEO - 4"
+             class="rounded-lg shadow-md cursor-pointer gallery-thumb focus-outline"
+             tabindex="0" data-gallery="trilha" />
+      </div>
+    </section>
+
+    <section id="contato" class="px-8 py-20 border-t border-gray-200">
+      <div class="max-w-4xl mx-auto">
+        <h3 class="text-3xl font-semibold mb-10 text-center text-gray-900">Entre em Contato</h3>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+
+          <div>
+            <h4 class="text-xl font-medium mb-4">Envie uma Mensagem</h4>
+            <form class="space-y-4">
+              <input type="text" placeholder="Seu Nome" class="w-full px-4 py-3 border border-gray-300 rounded-lg" required />
+              <input type="email" placeholder="Seu Email" class="w-full px-4 py-3 border border-gray-300 rounded-lg" required />
+              <textarea placeholder="Sua Mensagem" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg" required></textarea>
+              <button class="w-full bg-green-600 text-white py-3 rounded-lg font-semibold hover:bg-green-700">Enviar</button>
+            </form>
+          </div>
+
+          <div>
+            <h4 class="text-xl font-medium mb-4">Nossa Localização</h4>
+            <p class="text-gray-600 mb-6">IFBA Campus Simões Filho</p>
+
+            <p class="text-gray-800 font-semibold">Endereço:</p>
+            <p class="text-gray-600">R. Vital Brasil, Pitanguinha — Simões Filho</p>
+
+            <p class="text-gray-800 font-semibold pt-4">Redes IFBA-SF:</p>
+            <a href="https://portal.ifba.edu.br/simoes-filho" class="block text-blue-600">🌐 Site Oficial</a>
+            <a href="https://www.instagram.com/ifbasimoes/" class="block text-pink-600">📸 Instagram</a>
+            <a href="https://www.youtube.com/channel/UCyCPdBXqatYjrOhqY0k3sMQ" class="block text-red-600">▶️ YouTube</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <footer class="px-8 py-12 bg-gray-100 text-center text-sm text-gray-500">
+      © 2025 Guardiões da APA — Todos os direitos reservados.
+    </footer>
+
+    <script>
+      const lightbox = document.getElementById("lightbox");
+      const lbImg = document.getElementById("lb-img");
+      const lbClose = document.getElementById("lb-close");
+      const lbNext = document.getElementById("lb-next");
+      const lbPrev = document.getElementById("lb-prev");
+
+      function gatherGallery(startEl) {
+        const galleryName = startEl.dataset.gallery;
+        if (galleryName) {
+          return [...document.querySelectorAll(`img[data-gallery="${galleryName}"]`)];
+        }
+        return [...document.querySelectorAll('img[data-type="map"]')];
+      }
+
+      let currentGallery = [];
+      let currentIndex = 0;
+
+      function openLightboxWith(el) {
+        currentGallery = gatherGallery(el);
+        currentIndex = currentGallery.indexOf(el);
+        lbImg.src = el.src;
+        lightbox.classList.add("active");
+        document.body.style.overflow = "hidden";
+      }
+
+      document.querySelectorAll(".gallery-thumb").forEach(img => {
+        img.addEventListener("click", () => openLightboxWith(img));
+      });
+
+      lbClose.onclick = () => {
+        lightbox.classList.remove("active");
+        document.body.style.overflow = "";
+      };
+
+      lbNext.onclick = () => {
+        currentIndex = (currentIndex + 1) % currentGallery.length;
+        lbImg.src = currentGallery[currentIndex].src;
+      };
+
+      lbPrev.onclick = () => {
+        currentIndex = (currentIndex - 1 + currentGallery.length) % currentGallery.length;
+        lbImg.src = currentGallery[currentIndex].src;
+      };
+    </script>
+
+  </body>
+</html>
